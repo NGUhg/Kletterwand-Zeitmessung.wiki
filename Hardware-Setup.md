@@ -1,0 +1,2 @@
+#Hardware Controler:#
+The Controler is an Aduino Uno with an LCD-Shield. The LCD is an generic 16 Character by 2 Line LCD. On Analog Pin 1 and 2 Line go to the Hub behind the Wall, Analog Pin 3 is jused for the Display Keys.
